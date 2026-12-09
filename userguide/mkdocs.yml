@@ -1,0 +1,11 @@
+site_name: Concentriq <> QuPath Extension
+
+theme:
+  name: material
+
+markdown_extensions:
+  - admonition
+
+nav:
+  - User Guide: index.md
+  - System Administrators Guide: admin.md
