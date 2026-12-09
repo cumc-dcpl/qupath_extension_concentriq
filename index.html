@@ -1,0 +1,1025 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+      
+        <link rel="next" href="admin/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>Concentriq <> QuPath Extension</title>
+      
+    
+    
+      <link rel="stylesheet" href="assets/stylesheets/main.57a0d79d.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    <body dir="ltr">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#requirements" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="." title="Concentriq &lt;&gt; QuPath Extension" class="md-header__button md-logo" aria-label="Concentriq <> QuPath Extension" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Concentriq <> QuPath Extension
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              User Guide
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="." title="Concentriq &lt;&gt; QuPath Extension" class="md-nav__button md-logo" aria-label="Concentriq <> QuPath Extension" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Concentriq <> QuPath Extension
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    User Guide
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="." class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    User Guide
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#requirements" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Requirements
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#extension-installation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Extension Installation
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#extension-configuration" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Extension Configuration
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Extension Configuration">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#generate-an-api-key-in-concentriq-for-use-with-the-extension" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Generate an API key in Concentriq for use with the extension
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#configure-initial-setup-of-extension-in-qupath" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Configure initial setup of extension in QuPath
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#extension-usage" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Extension Usage
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Extension Usage">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#import-image-repositories-from-concentriq-into-qupath" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Import Image Repositories from Concentriq into QuPath
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#import-image-annotations-from-concentriq-into-qupath" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Import Image Annotations from Concentriq into QuPath
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#export-annotations-from-qupath-to-concentriq" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Export Annotations from QuPath to Concentriq
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Export Annotations from QuPath to Concentriq">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#after-modifying-or-adding-new-supported-annotations-these-can-be-transferred-into-concentriq" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        After modifying or adding new (supported) annotations, these can be transferred into Concentriq.
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#export-analysis-results-from-qupath-to-concentriq" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Export Analysis Results from QuPath to Concentriq
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Export Analysis Results from QuPath to Concentriq">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#share-analysis-results-with-others-by-exporting-them-to-concentriq" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Share analysis results with others by exporting them to Concentriq.
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#refresh-repository" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Refresh Repository
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Refresh Repository">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#retrieve-new-images-added-to-the-cq-repository-and-new-cq-annotations-added-to-the-currently-opened-image" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Retrieve new images added to the Cq repository and new Cq annotations added to the currently opened image.
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#reopening-a-previously-imported-repository" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Reopening a previously imported repository
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#unsupported-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Unsupported Functions
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#annotation-transformations" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Annotation Transformations
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="admin/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    System Administrators Guide
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#requirements" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Requirements
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#extension-installation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Extension Installation
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#extension-configuration" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Extension Configuration
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Extension Configuration">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#generate-an-api-key-in-concentriq-for-use-with-the-extension" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Generate an API key in Concentriq for use with the extension
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#configure-initial-setup-of-extension-in-qupath" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Configure initial setup of extension in QuPath
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#extension-usage" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Extension Usage
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Extension Usage">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#import-image-repositories-from-concentriq-into-qupath" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Import Image Repositories from Concentriq into QuPath
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#import-image-annotations-from-concentriq-into-qupath" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Import Image Annotations from Concentriq into QuPath
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#export-annotations-from-qupath-to-concentriq" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Export Annotations from QuPath to Concentriq
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Export Annotations from QuPath to Concentriq">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#after-modifying-or-adding-new-supported-annotations-these-can-be-transferred-into-concentriq" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        After modifying or adding new (supported) annotations, these can be transferred into Concentriq.
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#export-analysis-results-from-qupath-to-concentriq" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Export Analysis Results from QuPath to Concentriq
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Export Analysis Results from QuPath to Concentriq">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#share-analysis-results-with-others-by-exporting-them-to-concentriq" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Share analysis results with others by exporting them to Concentriq.
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#refresh-repository" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Refresh Repository
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Refresh Repository">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#retrieve-new-images-added-to-the-cq-repository-and-new-cq-annotations-added-to-the-currently-opened-image" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Retrieve new images added to the Cq repository and new Cq annotations added to the currently opened image.
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#reopening-a-previously-imported-repository" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Reopening a previously imported repository
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#unsupported-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Unsupported Functions
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#annotation-transformations" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Annotation Transformations
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+  <h1>User Guide</h1>
+
+<center> Concentriq LS <> QuPath Interface </center>
+<hr />
+<center>
+Gregory A. Wint, MS & Michael L. Miller, MD, PhD
+</center>
+
+<p><br></p>
+<p>The Concentriq-QuPath extension allows users to seamlessly leverage QuPath’s open and versatile
+ecosystem with Concentriq LS the DCPL’s supported image management and storage platform. Users no
+longer need to download and separately manage local versions of their images.</p>
+<div class="admonition warning">
+<p>This software is in active development (beta product). It is provided 'as is' and 'as available' with all faults and without warranty of any kind. The DCPL expressly disclaims all 
+warranties, whether express, implied, or statutory, including but not limited to implied 
+warranties of merchantability, fitness for a particular purpose, and non-infringement.</p>
+</div>
+<h2 id="requirements"><strong>Requirements</strong></h2>
+<ul>
+<li>QuPath (v7.0, Mac OS or Windows).</li>
+<li>Access to DCPL’s Concentriq LS (including internet and supported web browser).</li>
+</ul>
+<h2 id="extension-installation"><strong>Extension Installation</strong></h2>
+<ul>
+<li>Open QuPath and navigate to Extensions &gt; Manage Extensions &gt; Manage Extension Catalogs, then
+paste "https://github.com/cumc-dcpl/cumc-dcpl-catalog" into the text input at the bottom, then
+click the ‘Add’ button.</li>
+</ul>
+<p><img alt="Menu item for managing extensions" src="img/manage_extensions_item.png" />
+<img alt="Menu item for managing extension catalogs" src="img/manage_extension_catalogs_image.png" />
+<img alt="Adding a catalog in qupath" src="img/catalog_add.png" />
+<img alt="Adding a catalog in qupath" src="img/install_extension_from_catalog.png" /></p>
+<ul>
+<li>Once installed, you will see “QuPath Concentriq Extension” item under the Extensions menu.</li>
+</ul>
+<h2 id="extension-configuration">Extension Configuration</h2>
+<h3 id="generate-an-api-key-in-concentriq-for-use-with-the-extension"><em>Generate an API key in Concentriq for use with the extension</em></h3>
+<ul>
+<li>
+<p>Go to <a href="https://cumc-dcpl.concentriq.proscia.com/">https://cumc-dcpl.concentriq.proscia.com</a> using a preferred and supported web browser and sign in with your CUMC credentials.
+<img alt="Sign into Concentriq" src="img/cq_sign_in_page.png" /></p>
+</li>
+<li>
+<p>After signing in using your CUMC credentials, click on the menu in the top-right (where your name
+and Concentriq role appear), then select “Account Settings”.</p>
+</li>
+</ul>
+<p><img alt="Sign into Concentriq" src="img/cq_account_settings_menu_option.png" /></p>
+<ul>
+<li>On the left side of the screen, under the “Account Settings” menu, click “Manage API Key”</li>
+</ul>
+<p><img alt="Sign into Concentriq" src="img/cq_api_key_creation_screen.png" /></p>
+<ul>
+<li>Click “Generate API Key” or “Regenerate API Key”, then copy the generated string.<ul>
+<li>You won’t be able to view this string once you leave this screen, so be sure to store it
+somewhere safe.</li>
+<li>In case you lose it, you can always perform these steps again to generate a new API Key.</li>
+</ul>
+</li>
+</ul>
+<div class="admonition warning">
+<p>TREAT THE API KEY LIKE A PASSWORD – KEEP IT SAFE AND SECURE.</p>
+</div>
+<h3 id="configure-initial-setup-of-extension-in-qupath"><em>Configure initial setup of extension in QuPath</em></h3>
+<ul>
+<li>
+<p>Once the Concentriq-QuPath extension is installed, you will notice the top-left or –center (window
+title) shows “<username not found>@”. This indicates the extension was installed successfully
+<img alt="Initial extension configuration state" src="img/initial_qupath_state.png" /></p>
+</li>
+<li>
+<p>In the menu bar, select Extension &gt; QuPath Concentriq Extension &gt; Edit Concentriq Configuration.
+<img alt="Open extension configuration modal" src="img/qupath_extension_menu_items_no_image_selected.png" /></p>
+</li>
+<li>
+<p>Enter the API Key generated in Concentriq, the URL for your target Concentriq environment, ‘7’ (do
+not include single-quotes) for the ‘App ID for Analysis Export’, and ‘qupath_analysis_sender’ (do
+not include single quotes) for the ‘Analysis Requester Username Field Key’, shown below:
+<img alt="Open extension configuration modal" src="img/updated_extension_config_modal.png" /></p>
+</li>
+<li>
+<p>You will know that your credentials (API URL + API Key) are correct when the QuPath window title
+displays your username and URL.</p>
+</li>
+</ul>
+<h2 id="extension-usage">Extension Usage</h2>
+<h3 id="import-image-repositories-from-concentriq-into-qupath"><em>Import Image Repositories from Concentriq into QuPath</em></h3>
+<ul>
+<li>Click Extensions &gt; QuPath Concentriq Extension &gt; Open Repository Import Dialog. </li>
+<li>A table displaying all image repositories to which the user has access will appear. Optionally, the 
+search bar near the top can be used to narrow down selections based on repository name. Select 
+the desired repository and then hit the “Import" button.</li>
+</ul>
+<p><img alt="Open extension configuration modal" src="img/qupath_repository_picker_view.png" /></p>
+<ul>
+<li>Once the repository import process completes successfully, the Project tab (left-hand panel of QuPath) will be populated with the repository images.</li>
+</ul>
+<p><img alt="Image list of imported project" src="img/populated_image_picker.png" /></p>
+<ul>
+<li>A project is automatically created, and annotation classes associated with the repository are 
+retrieved (and displays in the class list section, annotations tab).</li>
+</ul>
+<p><img alt="Annotation class list for the selected repository" src="img/qupath_annotation_class_list_after_import.png" /></p>
+<h3 id="import-image-annotations-from-concentriq-into-qupath"><em>Import Image Annotations from Concentriq into QuPath</em></h3>
+<ul>
+<li>To open and view an image, double-click any image from the left-hand Project tab. Supported 
+annotations are automatically fetched.  See the “Unsupported Functions” and “Annotation 
+Transformations” section below to see what annotation types are and are not supported.</li>
+</ul>
+<p><img alt="Image from project with annotations" src="img/annotations_fetched_automatically.png" /></p>
+<h3 id="export-annotations-from-qupath-to-concentriq"><em>Export Annotations from QuPath to Concentriq</em></h3>
+<h5 id="after-modifying-or-adding-new-supported-annotations-these-can-be-transferred-into-concentriq">After modifying or adding new (supported) annotations, these can be transferred into Concentriq.</h5>
+<ul>
+<li>Click Extensions &gt; QuPath Concentriq Extension &gt; Export Annotations to Concentriq. </li>
+<li>Any newly added annotations in QuPath (those not initially imported from Concentriq upon 
+double-clicking the desired image) will be created in Concentriq. Any existing annotations that 
+have been locally altered using QuPath’s tools will have an update operation performed that may 
+update the associated annotation class or the ROI’s geometry. Success is indicated by a pop-up 
+message in the bottom-right indicating a successful export.</li>
+</ul>
+<p><img alt="Successfully exported annotations message" src="img/successful_annotation_export_attempt_message.png" /></p>
+<h3 id="export-analysis-results-from-qupath-to-concentriq"><em>Export Analysis Results from QuPath to Concentriq</em></h3>
+<h5 id="share-analysis-results-with-others-by-exporting-them-to-concentriq">Share analysis results with others by exporting them to Concentriq.</h5>
+<ul>
+<li>In QuPath, select the annotation that contains the analysis results you wish to export.  An 
+annotation must be selected when using this feature, otherwise an error will show, as below:</li>
+</ul>
+<p><img alt="Error caused by attmepting to export analysis results with non annotation selected" src="img/attempted_analysis_export_wo_annotation_selected.png" /></p>
+<ul>
+<li>Click Extensions &gt; QuPath Concentriq Extension &gt; Export Analysis Results to Concentriq. </li>
+<li>If the analysis export was successful, you will see a message indicating so in the bottom-right 
+corner of the QuPath window, as shown below:</li>
+</ul>
+<p><img alt="Successful attmept to export analysis results" src="img/successful_analysis_result_export_message.png" /></p>
+<ul>
+<li>To view the analysis results back in Concentriq LS, navigate to the image and click on the 
+“Analyses” tab in the right-side panel, and click the analysis of interest using the last updated date 
+and Requester UNI field viewable when clicking into the analysis as a guide.</li>
+</ul>
+<p><img alt="Analsyes in side panel" src="img/analysis_results_panel_items_to_select.png" /></p>
+<ul>
+<li>The cells shown will match in color and location what appears in QuPath, as shown below:</li>
+</ul>
+<p><img alt="Expanded analysis results in concentriq side panel" src="img/expanded_analysis_in_panel.png" />
+<img alt="Analysis results in qupath" src="img/analysis_results_in_qupath.png" /></p>
+<h3 id="refresh-repository"><em>Refresh Repository</em></h3>
+<h5 id="retrieve-new-images-added-to-the-cq-repository-and-new-cq-annotations-added-to-the-currently-opened-image">Retrieve new images added to the Cq repository and new Cq annotations added to the currently opened image.</h5>
+<ul>
+<li>To do so, in QuPath’s main menu bar, click Extensions &gt; QuPath Concentriq Extension &gt; Refresh. </li>
+<li>Any annotations currently being tracked in Cq are updated to reflect the current geometry and 
+annotation class shown in Concentriq.  </li>
+<li>Any annotations added in QuPath but not yet exported using the Export Annotations to Concentriq 
+are left unchanged. </li>
+<li>A successful refresh operation is indicated by a popup message appearing in the bottom-right 
+corner of the QuPath window</li>
+</ul>
+<p><img alt="Successful annotation refresh message" src="img/successful_annotation_refresh_message.png" /></p>
+<h3 id="reopening-a-previously-imported-repository"><em>Reopening a previously imported repository</em></h3>
+<ul>
+<li>After a repository is imported into QuPath, it is saved to disk and can be reopened by selecting File &gt; Recent Projects or File &gt; Projects &gt; Open project… <ul>
+<li>All projects are imported into the QuPath User Directory within a cumc-dcpl folder <ul>
+<li>e.g Importing a repository on a Windows machine creates a project at 
+“C:\Users\<UNI>\QuPath\v0.7\cumc-dcpl\<UNI>\<UNI><em><repository group 
+name></em><repository group ID>\<UNI><em><repository name></em><repository ID>” </li>
+</ul>
+</li>
+</ul>
+</li>
+<li>Attempting to re-import a previously imported project may overwrite data, including any analyses 
+or annotations that are not supported by Cq. </li>
+</ul>
+<h2 id="unsupported-functions"><strong>Unsupported Functions</strong></h2>
+<ul>
+<li>The extension does not support all QuPath features (e.g using the brush tool to turn an existing
+polygon into a multi-polygon consisting of distinct, enclosed islands).</li>
+<li>Exporting multi-polygon (a single geometry consisting of multiple unconnected ‘islands’), polyline,
+or multi-point annotations from QuPath to Concentriq</li>
+<li>Importing partially intersecting negative regions from Concentriq to QuPath</li>
+<li>Exporting tile-based / TMA-core analysis results from QuPath to Concentriq (cell annotation
+results are supported)</li>
+<li>Images added to QuPath are NOT pushed to Cq. Image transfers are one-way (Cq -&gt; QuPath) while
+supported annotations are two-way (Cq &lt;-&gt; QuPath).</li>
+<li>Only RGB photometric (bright field) images are currently supported. Multichannel images are NOT
+yet supported.</li>
+<li>Image deletions performed in QuPath do not delete the image in Concentriq</li>
+<li>Image deletions performed in Concentriq do not delete the image in QuPath</li>
+<li>Subsequent attempts to load that image in QuPath will produce an error</li>
+</ul>
+<h2 id="annotation-transformations"><strong>Annotation Transformations</strong></h2>
+<ul>
+<li>Concentriq’s ‘ruler’ annotation type is treated as equivalent to QuPath’s ‘line’</li>
+<li>Concentriq’s ‘pin’ annotation type is treated as equivalent to QuPath’s ‘point’</li>
+<li>Concentriq’s negative region annotations will create a Geometry with holes in QuPath given that
+negative region is paired with a positive annotation that it (1) overlaps and (2) shares an annotation
+class with</li>
+<li>When importing images that feature negative region annotations the extension will try to alter
+slightly those negative region annotations to be fully contained within a positive region that it (1)
+overlaps and (2) shares an annotation class with.</li>
+<li>You will have the opportunity to decide if the alterations to a given negative region are
+acceptable. See the “Export annotations from QuPath to Concentriq” section for details on
+how to save those changes back to Concentriq.</li>
+<li>WARNING: This export process may cause the geometric information assigned to each
+negative region to be swapped with another negative region that (1) lies within the
+same positive region annotation and (2) has the same annotation class</li>
+<li>In cases where the negative region spills outside of its associated positive region to a large
+degree, that negative region is currently ignored when importing annotations to QuPath</li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": ".", "features": [], "search": "assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>
